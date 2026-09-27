@@ -20,6 +20,13 @@ food-processing or real-system experimental evidence. I retain this as a
 useful boundary: methodological maturity does not substitute for the domain
 evidence expected by a specialist journal. [Public-safe review record](https://github.com/lijincheng494gmail/riec-research-portfolio/blob/main/review_history/AFR_CHANGE_MATRIX.md).
 
+A forestry-residue biochar benchmark later received one minor- and one
+major-revision recommendation, both recognizing value, while the editor closed
+the *Industrial Crops & Products* acceptance path and requested revision for
+likely transfer. This unusual decision is retained as evidence that reviewer
+assessment, scientific reparability and editorial venue fit are distinct.
+[Public-safe decision record](https://github.com/lijincheng494gmail/riec-research-portfolio/blob/main/review_history/ICP_TRANSFER_REVISION_MATRIX.md).
+
 The complete project map, publication boundaries and status notes are in the [RIEC research portfolio](https://github.com/lijincheng494gmail/riec-research-portfolio).
 
 ## Documented research development
