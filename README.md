@@ -8,6 +8,8 @@ I want to understand how neural circuits adapt when people learn to control exte
 
 I also develop statistical methods for model comparison and study how AI agents use evidence and draw conclusions over the course of an investigation.
 
+**Code** · [EMG-Lab](https://github.com/lijincheng494gmail/EMG-Lab) · [EEG](https://github.com/lijincheng494gmail/riec-bci) · [Model selection](https://github.com/lijincheng494gmail/riec-l1-conflict-resolution) · [AI agents](https://github.com/lijincheng494gmail/riec-agent) · [Population dynamics](https://github.com/lijincheng494gmail/project-3h-research-extensions) · [TopoWorld](https://github.com/lijincheng494gmail/TopoWorld-Eval)
+
 ## Selected research
 
 | Project | What I studied |
