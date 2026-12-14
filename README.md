@@ -1,50 +1,39 @@
 # Jincheng Li
 
-Undergraduate researcher, Department of Mathematical Sciences, University of Nottingham Ningbo China.
+Undergraduate researcher · Department of Mathematical Sciences · University of Nottingham Ningbo China
 
-I study how analytical choices affect the authority of scientific conclusions. My work develops auditable statistical and computational procedures for deciding when results may support a claim, when evidence should be downgraded, and when a system should abstain. I am now building the domain knowledge and experimental training needed to apply these questions to computational neuroscience.
+[ORCID](https://orcid.org/0009-0001-3100-5272) · [Email](mailto:smyjl12@nottingham.edu.cn) · [Interactive EMG notes · English / 中文](https://lijincheng494gmail.github.io/EMG-Lab/)
 
-## Research trajectory
+I want to understand how neural circuits adapt when people learn to control external devices. Can we learn an extra degree of control through feedback while preserving ordinary movement?
 
-- **RIEC-L1** — evidence-led conflict resolution within finite engineering model libraries. [Paper](https://doi.org/10.1016/j.array.2026.101097) · [Code](https://github.com/lijincheng494gmail/riec-l1-conflict-resolution)
-- **RIEC-BCI** — how evaluation worlds reshape apparent motor-imagery EEG pipeline performance and selection. Public preprint: [SSRN, DOI 10.2139/ssrn.7353471](https://doi.org/10.2139/ssrn.7353471). Submission-tracking status: under review at *Array* as of 2 September 2026 (`ARRAY-D-26-05336`). [Repository](https://github.com/lijincheng494gmail/riec-bci)
-- **RIEC-Core** — a frozen protocol-to-claim governance architecture for heterogeneous research workflows. A reframed manuscript has a submission-tracking status of under review at *Knowledge-Based Systems* as of 3 September 2026 (`KNOSYS-D-26-19947`); the earlier single-author SSRN preprint remains public. [Preprint](https://doi.org/10.2139/ssrn.7264499) · [Repository](https://github.com/lijincheng494gmail/riec-core)
-- **RIEC-Agent** — when locally compliant AI agents collectively exhaust shared evidence authority under adaptive search. [Preprint](https://doi.org/10.2139/ssrn.7298738) · [Repository](https://github.com/lijincheng494gmail/riec-agent)
+I also develop statistical methods for model comparison and study how AI agents use evidence and draw conclusions over the course of an investigation.
 
-Earlier public applications include [peptide–protein docking](https://doi.org/10.2139/ssrn.7170499), [sustainability evidence tables](https://doi.org/10.2139/ssrn.6517459) and [factory digitalization](https://doi.org/10.2139/ssrn.6478802).
+## Selected research
 
-An olive-oil deterioration manuscript also completed an approximately
-six-month *Applied Food Research* review in September 2026. Four of five
-reports treated it as acceptable or revisable, but the editor required new
-food-processing or real-system experimental evidence. I retain this as a
-useful boundary: methodological maturity does not substitute for the domain
-evidence expected by a specialist journal. [Public-safe review record](https://github.com/lijincheng494gmail/riec-research-portfolio/blob/main/review_history/AFR_CHANGE_MATRIX.md).
+| Project | What I studied |
+| :--- | :--- |
+| **Motoneuron modeling**<br>[Preprint](https://doi.org/10.2139/ssrn.7701603) | I estimated three hidden inputs from the spike trains of 20 simulated motoneurons. In 168 partially observed populations, accuracy depended on both the number and identity of the recorded units. |
+| **Motor imagery EEG**<br>[Preprint](https://doi.org/10.2139/ssrn.7353471) · [Code](https://github.com/lijincheng494gmail/riec-bci) | I compared five decoders across six datasets with 283 participants. On four datasets, the best decoder for new participants differed from the one that performed best within sessions. |
+| **Model selection**<br>[Article in *Array*](https://doi.org/10.1016/j.array.2026.101097) · [Code](https://github.com/lijincheng494gmail/riec-l1-conflict-resolution) | Across six drying conditions, prediction error favored a model with four parameters. A rule that also penalized complexity retained a two-parameter model class. |
+| **Scientific AI agents**<br>[Preprint](https://doi.org/10.2139/ssrn.7298738) · [Code](https://github.com/lijincheng494gmail/riec-agent) | What happens when agents reuse the same evidence? In 18,000 null simulations, the risk of at least one false claim fell from 12.93% with local resets to 4.28% with a shared, persistent record. |
+| **Population dynamics**<br>[Models and Lean proofs](https://github.com/lijincheng494gmail/project-3h-research-extensions) | I led three extensions of a six-student project on predator–prey dynamics. We studied how predation and competition affect coexistence, then tested predictions under conditions held out during fitting. |
+| **Spatial reasoning**<br>[TopoWorld-Eval](https://github.com/lijincheng494gmail/TopoWorld-Eval) · [Release](https://github.com/lijincheng494gmail/TopoWorld-Eval/releases/tag/v1.0.0) | Yuxuan Li and I tested whether models could construct coherent 3D worlds from architectural drawings. In one case, a model answered all eight spatial questions correctly but generated stairs that intersected a floor slab. |
 
-A forestry-residue biochar benchmark later received one minor- and one
-major-revision recommendation, both recognizing value, while the editor closed
-the *Industrial Crops & Products* acceptance path and requested revision for
-likely transfer. This unusual decision is retained as evidence that reviewer
-assessment, scientific reparability and editorial venue fit are distinct.
-[Public-safe decision record](https://github.com/lijincheng494gmail/riec-research-portfolio/blob/main/review_history/ICP_TRANSFER_REVISION_MATRIX.md).
+Further reading · [How analysis protocols constrain scientific claims](https://doi.org/10.2139/ssrn.7412290) (preprint)
 
-The complete project map, publication boundaries and status notes are in the [RIEC research portfolio](https://github.com/lijincheng494gmail/riec-research-portfolio).
+## EMG-Lab
 
-## Documented research development
+My two-channel surface EMG kit came with Windows software. I had a Mac, so I built a Python service and a browser interface to record and replay muscle activity. I kept all five recordings, including the ones that helped me diagnose interference.
 
-The public portfolio also records the unsuccessful work that changed the
-programme. A September 2025 pre-RIEC submission showed that AI could rapidly
-produce a computationally complete pipeline without automatically producing
-stable evidence or defensible claims. A later Factory manuscript underwent a
-substantial cluster-aware and simulation-based revision but was rejected when
-independent industrial validation and component-level necessity remained
-unresolved. RIEC-BCI, RIEC-Core and RIEC-Agent were developed after that
-decision as distinct responses to evaluation-world, claim-authority and
-distributed-evidence problems.
+<p align="center">
+  <a href="https://github.com/lijincheng494gmail/EMG-Lab/blob/main/docs/HARDWARE_GUIDE.md"><img width="29%" src="https://raw.githubusercontent.com/lijincheng494gmail/EMG-Lab/main/docs/assets/macos-dual-channel-setup.jpg" alt="My surface EMG setup with two channels connected to a MacBook Pro"></a>
+  <a href="https://github.com/lijincheng494gmail/EMG-Lab/blob/main/reports/TECHNICAL_REPORT.md"><img width="66%" src="https://raw.githubusercontent.com/lijincheng494gmail/EMG-Lab/main/reports/figures/dual_channel_activity.png" alt="Two recorded EMG channels and their moving RMS amplitudes across ten activity intervals"></a>
+</p>
 
-[Read the public-safe revision history and source register](https://github.com/lijincheng494gmail/riec-research-portfolio/blob/main/PEER_REVIEW_AND_REVISION_HISTORY.md).
+[Explore 25 interactive modules](https://lijincheng494gmail.github.io/EMG-Lab/) · [Code and recordings](https://github.com/lijincheng494gmail/EMG-Lab) · [Technical report](https://github.com/lijincheng494gmail/EMG-Lab/blob/main/reports/TECHNICAL_REPORT.md)
 
-## Working principle
+## How I work with AI
 
-AI expands execution bandwidth; scientific direction, verification and responsibility remain human obligations. I use AI for implementation, language editing and artifact organization while retaining responsibility for the research question, protocol freezes, evidential boundaries, stop/go decisions and final claims.
+I use AI agents to help me read papers, write code, and run experiments. I choose the questions and controls, check the outputs, and decide which conclusions the evidence supports. In EMG-Lab, I tested what the receiver picked up with the leads left floating before interpreting the signals from my arm.
 
-[ORCID](https://orcid.org/0009-0001-3100-5272) · Contact: [smyjl12@nottingham.edu.cn](mailto:smyjl12@nottingham.edu.cn)
+[EMG-Lab contributions](https://github.com/lijincheng494gmail/EMG-Lab/blob/main/docs/AI_AND_CONTRIBUTIONS.md) · [Statistical methods portfolio and revision history](https://github.com/lijincheng494gmail/riec-research-portfolio)
